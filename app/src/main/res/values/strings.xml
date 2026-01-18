@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NFC Card Duplicator</string>
+
+    <!-- Main Activity Strings -->
+    <string name="mode_read">Mode: Baca Kartu</string>
+    <string name="mode_write">Mode: Tulis Kartu</string>
+    <string name="instruction_read">Tempelkan kartu yang akan diduplikasi</string>
+    <string name="instruction_write">Tempelkan kartu kosong untuk menulis data</string>
+
+    <!-- Button Texts -->
+    <string name="btn_switch_to_write">Beralih ke Mode Tulis</string>
+    <string name="btn_switch_to_read">Kembali ke Mode Baca</string>
+    <string name="btn_clear_data">Hapus Data</string>
+    <string name="btn_nfc_settings">Pengaturan NFC</string>
+
+    <!-- Progress Messages -->
+    <string name="progress_no_data">Belum ada data kartu</string>
+    <string name="progress_data_stored">Data kartu tersimpan - Siap untuk menulis</string>
+    <string name="progress_ready_write">Siap menulis ke kartu baru</string>
+    <string name="progress_card_read">Kartu berhasil dibaca!</string>
+    <string name="progress_card_written">Kartu berhasil ditulis!</string>
+
+    <!-- Card Info -->
+    <string name="card_info_title">Informasi Kartu</string>
+    <string name="card_info_empty">Belum ada kartu yang dibaca</string>
+    <string name="card_info_format">Jenis: %1$s\nUkuran: %2$d bytes</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_nfc_not_supported">NFC tidak didukung pada perangkat ini</string>
+    <string name="toast_nfc_disabled">NFC tidak aktif. Mohon aktifkan NFC</string>
+    <string name="toast_switch_to_read">Beralih ke mode baca kartu</string>
+    <string name="toast_switch_to_write">Beralih ke mode tulis kartu</string>
+    <string name="toast_data_cleared">Data kartu dihapus</string>
+    <string name="toast_card_read_success">Kartu berhasil dibaca! Ukuran: %1$d bytes</string>
+    <string name="toast_card_duplicated">Kartu berhasil diduplikasi!</string>
+    <string name="toast_no_data_to_write">Tidak ada data untuk ditulis</string>
+    <string name="toast_read_error">Gagal membaca kartu: %1$s</string>
+    <string name="toast_write_error">Gagal menulis kartu: %1$s</string>
+
+    <!-- Help Section -->
+    <string name="help_title">💡 Cara Penggunaan</string>
+    <string name="help_content">1. Pastikan NFC aktif\n2. Tempelkan kartu yang akan diduplikasi\n3. Beralih ke mode tulis\n4. Tempelkan kartu kosong\n5. Selesai!</string>
+
+    <!-- Error Messages -->
+    <string name="error_nfc_unavailable">NFC tidak tersedia</string>
+    <string name="error_card_read_failed">Gagal membaca kartu</string>
+    <string name="error_card_write_failed">Gagal menulis kartu</string>
+    <string name="error_unsupported_card">Kartu tidak didukung</string>
+
+    <!-- Content Descriptions for Accessibility -->
+    <string name="cd_nfc_status_icon">Ikon status NFC</string>
+    <string name="cd_card_info_container">Container informasi kartu</string>
+
+</resources>
